@@ -6,6 +6,7 @@ export VAULT_SERVER_URL="$BAO_ADDR"
 
 # Add psql path
 export PATH="/opt/homebrew/opt/libpq/bin:$PATH"
+export PATH="$HOME/.local/share/artifact-server/artifactserver/bin:$PATH"
 
 function gcp-login() {
   gcloud auth login
