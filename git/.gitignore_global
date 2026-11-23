@@ -6,3 +6,6 @@
 
 # Test helm chart values
 test-values*.yaml
+
+# Claude
+**/.claude/settings.local.json
